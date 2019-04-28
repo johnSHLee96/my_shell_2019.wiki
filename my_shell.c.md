@@ -1,5 +1,8 @@
 # my_shell.c 코드 설명
 
+￼![my_shell_init](https://user-images.githubusercontent.com/17093142/56859661-03868000-69c9-11e9-923e-677971332f0e.png)
+<실행 예시>
+
 나만의 쉘 프로그램의 메인 코드
 
     while (1) {
@@ -71,3 +74,9 @@ pid 값을 이용해 자식 프로세스면 args[0]에 저장된 명령어를 �
 	}
 
 exit와 cd같은 간단한 명령어는 my_shell에 구현했다. 
+
+![my_shell_cd](https://user-images.githubusercontent.com/17093142/56859673-2add4d00-69c9-11e9-8a3b-7352e5aa9fe7.png)
+<cd 실행 예시>
+
+![my_shell_exit](https://user-images.githubusercontent.com/17093142/56859676-3a5c9600-69c9-11e9-8a35-22c789cd6015.png)
+<exit 실행 예시>
